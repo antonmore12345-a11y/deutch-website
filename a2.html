@@ -1,0 +1,48 @@
+<div class="container">
+    <div class="card">
+        <h2>Задание 1: Переведите на немецкий: "Я читаю книгу"</h2>
+        <input type="text" id="a2q1">
+        <button onclick="checkA2Q1()">Проверить</button>
+        <p id="a2r1"></p>
+    </div>
+
+    <div class="card">
+        <h2>Задание 2: Выберите правильное предложение</h2>
+        <select id="a2q2">
+            <option value="">--Выберите--</option>
+            <option value="Sie geht zur Arbeit">Sie geht zur Arbeit</option>
+            <option value="Er spielt Fußball">Er spielt Fußball</option>
+            <option value="Ich esse Brot">Ich esse Brot</option>
+        </select>
+        <button onclick="checkA2Q2()">Проверить</button>
+        <p id="a2r2"></p>
+    </div>
+
+    <div class="card">
+        <h2>Задание 3: Составьте предложение из слов: "Er / einen / Apfel / isst"</h2>
+        <input type="text" id="a2q3">
+        <button onclick="checkA2Q3()">Проверить</button>
+        <p id="a2r3"></p>
+    </div>
+</div>
+
+<script>
+function checkA2Q1() {
+    const answer = document.getElementById('a2q1').value.toLowerCase().replace(/\s+/g, ' ');
+    document.getElementById('a2r1').textContent =
+        (answer === "ich lese ein buch") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+
+function checkA2Q2() {
+    const answer = document.getElementById('a2q2').value;
+    document.getElementById('a2r2').textContent =
+        (answer === "Sie geht zur Arbeit") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+
+function checkA2Q3() {
+    const answer = document.getElementById('a2q3').value.toLowerCase().replace(/\s+/g, ' ');
+    document.getElementById('a2r3').textContent =
+        (answer === "er isst einen apfel") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+</script>
+

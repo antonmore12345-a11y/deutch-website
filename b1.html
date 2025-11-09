@@ -1,0 +1,47 @@
+<div class="container">
+    <div class="card">
+        <h2>Задание 1: Переведите на немецкий: "Вчера я видел интересный фильм"</h2>
+        <input type="text" id="b1q1">
+        <button onclick="checkB1Q1()">Проверить</button>
+        <p id="b1r1"></p>
+    </div>
+
+    <div class="card">
+        <h2>Задание 2: Выберите правильное предложение с правильным временем</h2>
+        <select id="b1q2">
+            <option value="">--Выберите--</option>
+            <option value="Ich habe ein Buch gelesen">Ich habe ein Buch gelesen</option>
+            <option value="Ich lese ein Buch">Ich lese ein Buch</option>
+            <option value="Ich werde ein Buch lesen">Ich werde ein Buch lesen</option>
+        </select>
+        <button onclick="checkB1Q2()">Проверить</button>
+        <p id="b1r2"></p>
+    </div>
+
+    <div class="card">
+        <h2>Задание 3: Составьте предложение из слов: "Gestern / wir / einen / Film / gesehen / haben"</h2>
+        <input type="text" id="b1q3">
+        <button onclick="checkB1Q3()">Проверить</button>
+        <p id="b1r3"></p>
+    </div>
+</div>
+
+<script>
+function checkB1Q1() {
+    const answer = document.getElementById('b1q1').value.toLowerCase().replace(/\s+/g, ' ');
+    document.getElementById('b1r1').textContent =
+        (answer === "gestern habe ich einen interessanten film gesehen") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+
+function checkB1Q2() {
+    const answer = document.getElementById('b1q2').value;
+    document.getElementById('b1r2').textContent =
+        (answer === "Ich habe ein Buch gelesen") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+
+function checkB1Q3() {
+    const answer = document.getElementById('b1q3').value.toLowerCase().replace(/\s+/g, ' ');
+    document.getElementById('b1r3').textContent =
+        (answer === "gestern haben wir einen film gesehen") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+</script>

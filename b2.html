@@ -1,0 +1,49 @@
+<div class="container">
+    <div class="card">
+        <h2>Задание 1: Переведите на немецкий: "Несмотря на дождь, мы продолжали прогулку"</h2>
+        <input type="text" id="b2q1">
+        <button onclick="checkB2Q1()">Проверить</button>
+        <p id="b2r1"></p>
+    </div>
+
+    <div class="card">
+        <h2>Задание 2: Выберите правильное сложноподчинённое предложение</h2>
+        <select id="b2q2">
+            <option value="">--Выберите--</option>
+            <option value="Obwohl es regnete, gingen wir spazieren">Obwohl es regnete, gingen wir spazieren</option>
+            <option value="Wir gehen spazieren, weil es regnet">Wir gehen spazieren, weil es regnet</option>
+            <option value="Wir haben spazieren gegangen">Wir haben spazieren gegangen</option>
+        </select>
+        <button onclick="checkB2Q2()">Проверить</button>
+        <p id="b2r2"></p>
+    </div>
+
+    <div class="card">
+        <h2>Задание 3: Составьте предложение из слов: "Trotz / des / Regens / sind / wir / spazieren / gegangen"</h2>
+        <input type="text" id="b2q3">
+        <button onclick="checkB2Q3()">Проверить</button>
+        <p id="b2r3"></p>
+    </div>
+</div>
+
+<script>
+function checkB2Q1() {
+    const answer = document.getElementById('b2q1').value.toLowerCase().replace(/\s+/g, ' ');
+    document.getElementById('b2r1').textContent =
+        (answer === "trotz des regens sind wir spazieren gegangen") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+
+function checkB2Q2() {
+    const answer = document.getElementById('b2q2').value;
+    document.getElementById('b2r2').textContent =
+        (answer === "Obwohl es regnete, gingen wir spazieren") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+
+function checkB2Q3() {
+    const answer = document.getElementById('b2q3').value.toLowerCase().replace(/\s+/g, ' ');
+    document.getElementById('b2r3').textContent =
+        (answer === "trotz des regens sind wir spazieren gegangen") ? "Правильно!" : "Попробуйте ещё раз!";
+}
+</script>
+
+
